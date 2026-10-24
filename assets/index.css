@@ -49,6 +49,18 @@ body.quarto-dark {
   font-family: "Noto Sans", sans-serif !important;
   font-size: 0.825rem !important;
 }
+
+/* Footer only uses the left slot; on mobile Quarto stacks the empty
+   center/right slots below it with large margins */
+@media (max-width: 767.98px) {
+  .nav-footer-center,
+  .nav-footer-right {
+    display: none !important;
+  }
+  .nav-footer-left {
+    margin-bottom: 0 !important;
+  }
+}
 h1, h2, h3 {
   font-family: "New York", Georgia, "Times New Roman", serif;
 }
@@ -207,8 +219,9 @@ div.quarto-post a {
   color: var(--jc-hover);
 }
 
-/* Keep navbar links visible on mobile */
-@media (max-width: 768px) {
+/* Keep navbar links visible on mobile, with the dark-mode toggle after them
+   (matches Bootstrap's navbar-expand-lg collapse breakpoint) */
+@media (max-width: 991.98px) {
   .navbar-nav {
     flex-direction: row !important;
     justify-content: flex-end !important;
@@ -216,6 +229,12 @@ div.quarto-post a {
   .navbar-collapse {
     display: flex !important;
     flex-basis: auto !important;
+    margin-left: auto;
+  }
+  /* Quarto sets .navbar .navbar-collapse { order: 20 } */
+  .navbar .quarto-navbar-tools {
+    order: 21;
+    margin-left: 0.5em;
   }
   .navbar-toggler {
     display: none !important;
