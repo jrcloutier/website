@@ -1,4 +1,43 @@
 /* ==============================
+   Color tokens (light / dark)
+============================== */
+:root {
+  --jc-bg: #FFFFFF;
+  --jc-text: #1F2529;
+  --jc-ink: #303841;
+  --jc-muted: #707073;
+  --jc-dek: #5A5A5A;
+  --jc-hover: darkgray;
+  --jc-rule: #000000;
+  --jc-hairline: rgba(0, 0, 0, 0.15);
+  --jc-hairline-strong: rgba(0, 0, 0, 0.25);
+  --jc-nav-border: lightgray;
+  --jc-chip: #F3F3F3;
+  --jc-chip-hover: #F5F5F5;
+  --jc-contact: #333A3F;
+  --jc-contact-icon: #4A4F54;
+  --jc-accent: #2185D5;
+}
+
+body.quarto-dark {
+  --jc-bg: #16191C;
+  --jc-text: #E3E5E8;
+  --jc-ink: #E8EAED;
+  --jc-muted: #9AA0A6;
+  --jc-dek: #B0B5BA;
+  --jc-hover: #9AA0A6;
+  --jc-rule: #E8EAED;
+  --jc-hairline: rgba(255, 255, 255, 0.15);
+  --jc-hairline-strong: rgba(255, 255, 255, 0.25);
+  --jc-nav-border: #2E3338;
+  --jc-chip: #2A2F34;
+  --jc-chip-hover: #24292E;
+  --jc-contact: #D5D8DB;
+  --jc-contact-icon: #3A4046;
+  --jc-accent: #5AA9E6;
+}
+
+/* ==============================
    Fonts
 ============================== */
 :root {
@@ -56,7 +95,7 @@ h4 {
 ============================== */
 div.quarto-post .metadata,
 div.quarto-post .metadata * {
-  color: #1F2529 !important;
+  color: var(--jc-text) !important;
   font-weight: 400 !important;
   font-family: "Noto Sans", sans-serif !important;
   text-transform: uppercase;
@@ -74,10 +113,27 @@ div.quarto-post .listing-title a {
   font-family: "New York", Georgia, "Times New Roman", serif !important;
 }
 
+#recent-work .quarto-post .listing-description,
+#recent-work .quarto-post .listing-description a {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--jc-dek);
+}
+
+#recent-work .quarto-post .listing-description {
+  margin-top: 0.25rem;
+}
+
+#recent-work .quarto-post .listing-title a:hover {
+  color: var(--jc-muted);
+}
+
 /* Reset links */
 div.quarto-post a {
   font-weight: normal;
-  color: #303841;
+  color: var(--jc-ink);
   text-decoration: none;
 }
 
@@ -85,17 +141,17 @@ div.quarto-post a {
    Navbar
 ============================== */
 .navbar {
-  background-color: #FFFFFF !important;
+  background-color: var(--jc-bg) !important;
   display: flex;
   justify-content: space-between; /* title left, links right */
   align-items: center;
   padding: 0.5rem 1rem;
-  border-bottom: solid 0.5px lightgray;
+  border-bottom: solid 0.5px var(--jc-nav-border);
 }
 
 .navbar-brand {
   margin-right: auto !important;
-  color: #303841 !important;
+  color: var(--jc-ink) !important;
   font-weight: 600;
   font-size: 1rem;
   font-family: "Noto Sans", sans-serif;
@@ -103,7 +159,7 @@ div.quarto-post a {
 }
 
 .navbar-brand:hover {
-  color: darkgray;
+  color: var(--jc-hover);
 }
 
 .navbar-nav {
@@ -114,17 +170,41 @@ div.quarto-post a {
 }
 
 .nav-link {
-  color: #303841;
+  color: var(--jc-ink);
   font-family: "Noto Sans", sans-serif;
 }
 
 .nav-link:hover,
 .nav-link:active {
-  color: darkgray;
+  color: var(--jc-hover);
 }
 
 .nav-link.active {
-  color: #303841 !important;
+  color: var(--jc-ink) !important;
+}
+
+/* Light/dark toggle: shows the mode you'd switch to (moon in light, sun in dark)
+   (replaces Quarto's switch icon, which is drawn white for a blue navbar) */
+.navbar .quarto-color-scheme-toggle .bi::before {
+  background-image: none !important;
+  font-family: "bootstrap-icons" !important;
+  content: "\f494"; /* moon-fill */
+  width: auto;
+  height: auto;
+  font-size: 1rem;
+  line-height: 1;
+  vertical-align: middle;
+  color: var(--jc-ink);
+  transition: color 0.15s ease;
+}
+
+.navbar .quarto-color-scheme-toggle.alternate .bi::before {
+  content: "\f5a1"; /* sun-fill */
+  font-size: 1.15rem;
+}
+
+.navbar .quarto-color-scheme-toggle:hover .bi::before {
+  color: var(--jc-hover);
 }
 
 /* Keep navbar links visible on mobile */
@@ -144,7 +224,7 @@ div.quarto-post a {
 
 /* Detached search button */
 .aa-DetachedSearchButton {
-  color: #303841 !important;
+  color: var(--jc-ink) !important;
   background: transparent !important;
   border: none !important;
   cursor: pointer;
@@ -163,6 +243,19 @@ div.quarto-post a {
 ============================== */
 #hero-heading p {
   text-align: left !important;
+}
+
+.quarto-about-solana h1.title {
+  font-size: clamp(2.2rem, 1.5rem + 2vw, 2.75rem);
+  margin-bottom: 0.7rem !important;
+}
+
+div.quarto-about-solana {
+  padding-bottom: 0 !important;
+}
+
+div.quarto-about-solana .about-entity .about-links {
+  padding-bottom: 0 !important;
 }
 
 /* ==============================
@@ -195,7 +288,7 @@ div.quarto-post a {
 }
 
 .quarto-about-solana .about-link {
-  background-color: #F3F3F3 !important;
+  background-color: var(--jc-chip) !important;
   border: none !important;
   border-radius: 50% !important;
   width: 2.5em !important;
@@ -211,7 +304,7 @@ div.quarto-post a {
 }
 
 .quarto-about-solana .about-link:hover {
-  background-color: #2185D5 !important;
+  background-color: var(--jc-accent) !important;
   border: none !important;
   transform: none !important;
 }
@@ -226,7 +319,7 @@ div.quarto-post a {
 .quarto-about-solana .about-link .fa,
 .quarto-about-solana .about-link .fa-brands {
   font-size: 1.1em;
-  color: #1F2529;
+  color: var(--jc-text);
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -254,7 +347,7 @@ div.quarto-post a {
 .contact-item {
   font-family: "Noto Sans", sans-serif;
   font-size: 0.95rem;
-  color: #333A3F;
+  color: var(--jc-contact);
   margin-bottom: 0.65rem !important;
 }
 .contact-item p {
@@ -267,18 +360,18 @@ div.quarto-post a {
   width: fit-content;
   padding: 0.2rem 0.65rem 0.2rem 0.2rem;
   border-radius: 999px;
-  color: #333A3F !important;
+  color: var(--jc-contact) !important;
   text-decoration: none !important;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
 .contact-item a:hover {
-  background-color: #F5F5F5 !important;
-  color: #333A3F !important;
+  background-color: var(--jc-chip-hover) !important;
+  color: var(--jc-contact) !important;
 }
 .contact-icon {
   width: 2em;
   height: 2em;
-  background-color: #4A4F54;
+  background-color: var(--jc-contact-icon);
   border-radius: 50%;
   display: inline-flex !important;
   align-items: center !important;
@@ -302,10 +395,15 @@ ul {
 ============================== */
 hr {
   border: none !important;
-  border-top: 2px solid #000000 !important;
+  border-top: 2px solid var(--jc-rule) !important;
   margin: 5rem 0 0.25rem !important;
   width: 100%;
   opacity: 1 !important;
+}
+
+/* Tighter rule between homepage hero and recent work */
+.quarto-about-solana ~ hr {
+  margin-top: 4rem !important;
 }
 
 /* ==============================
@@ -342,7 +440,7 @@ hr {
 
 a.webapp-blog-link,
 a.webapp-blog-link:visited {
-  color: #2185D5 !important;
+  color: var(--jc-accent) !important;
   text-decoration: underline !important;
   display: inline-block !important;
   margin-top: 0.5rem !important;
@@ -362,8 +460,8 @@ main,
 .quarto-container,
 .content,
 #quarto-content {
-  background-color: #FFFFFF !important;
-  color: #1F2529;
+  background-color: var(--jc-bg) !important;
+  color: var(--jc-text);
 }
 
 
@@ -402,7 +500,7 @@ main,
   padding-top: 0;
 }
 .honors-table table tr.year-row + tr {
-  border-top: 0.5px solid rgba(0, 0, 0, 0.25);
+  border-top: 0.5px solid var(--jc-hairline-strong);
 }
 .honors-table table tr.year-row + tr td {
   padding-top: 0.4rem;
@@ -410,7 +508,7 @@ main,
 .honors-table .award-project {
   display: block;
   font-size: 0.8rem;
-  color: #707073;
+  color: var(--jc-muted);
   margin-top: 0.1rem;
 }
 .honors-table table tr.award-org-row td {
@@ -419,10 +517,10 @@ main,
 .honors-table table tr.award-org-row td:first-child,
 .honors-table table tr.award-org-row td:first-child strong {
   font-weight: 600;
-  color: #303841;
+  color: var(--jc-ink);
 }
 .honors-table table tbody tr:not(.year-row):not(.award-org-row) td:nth-child(2),
 .honors-table table tbody tr:not(.year-row):not(.award-org-row) td:nth-child(3) {
   font-size: 0.8rem;
-  color: #707073;
+  color: var(--jc-muted);
 }
