@@ -14,6 +14,111 @@
     "text": "2026\n    Immunity Lost\n    Pittsburgh Post-Gazette\n  \n\n  \n  \n\n    \n    \n      \n        \n      \n\n      \n      Installments\n\n      \n\n        \n          \n            Part 1\n            Apr 20, 2026\n          \n          \n            Immunity Lost: How Pennsylvania’s falling school vaccination rates and enforcement failures put thousands of children at risk\n          \n        \n\n        \n          \n            Part 2\n            May 24, 2026\n          \n          \n            Pennsylvania schools shared widely debunked vaccine claims with thousands of parents\n          \n        \n\n        \n          \n            Part 3\n            Jul 24, 2026\n          \n          \n            The viral online attack on Pittsburgh doctors that sparked a national debate over vaccines\n          \n        \n\n        \n          \n            Part 4\n            Sep 6, 2026\n          \n          \n            Pennsylvania’s measles crisis: Inside the nation’s largest outbreak\n          \n        \n\n        \n          \n            Part 5\n            Sep 27, 2026\n          \n          \n            The tragic death of a Pennsylvania Amish woman stricken by measles\n          \n        \n\n      \n    \n\n    \n    \n\n      \n      Reporters\n      \n        Jimmy Cloutier\n        Mike Sallah\n        Michael Wereschagin\n        Hanna Webster"
   },
   {
+    "objectID": "slides/data-viz.html#why-use-graphics",
+    "href": "slides/data-viz.html#why-use-graphics",
+    "title": "Making data visual",
+    "section": "Why use graphics?",
+    "text": "Why use graphics?\n\n\n Show scale\n\n\n Compare\n\n\n Track change over time\n\n\n Reveal patterns and outliers\n\n\n Reveal clusters\n\n\n Show distribution\n\n\n Uncover relationships\n\n\n Explain a process\n\n\n Reconstruct an event"
+  },
+  {
+    "objectID": "slides/data-viz.html#best-practices",
+    "href": "slides/data-viz.html#best-practices",
+    "title": "Making data visual",
+    "section": "Best practices",
+    "text": "Best practices\n\n\nStart with a statement\n\n\nSimple is usually better\n\n\nCut the clutter\n\n\nUse color with purpose\n\n\nHeadline and chatter matter\n\n\nUse annotations and clear labels\n\n\nDesign for phones first\n\n\nCite sources\n\n\nGraphics should stand on their own\n\n\nSimple beats clever."
+  },
+  {
+    "objectID": "slides/data-viz.html#immunity-lost",
+    "href": "slides/data-viz.html#immunity-lost",
+    "title": "Making data visual",
+    "section": "Immunity Lost",
+    "text": "Immunity Lost\nA Post-Gazette investigation published in April found that in 2024, one in four kindergarten classrooms in Pennsylvania reported vaccination rates below the threshold for herd immunity for measles, leaving hundreds of classrooms vulnerable to the spread of the virus.\nDriving the trend: thousands of parents seeking exemptions from vaccine requirements.\nPublished in partnership with Frontline (PBS).\nRead the project"
+  },
+  {
+    "objectID": "slides/data-viz.html#section",
+    "href": "slides/data-viz.html#section",
+    "title": "Making data visual",
+    "section": "",
+    "text": "What we want to show\nSchools with low vaccination rates are scattered across Pennsylvania, leaving pockets of the state vulnerable to outbreaks."
+  },
+  {
+    "objectID": "slides/data-viz.html#mapping-vaccination-rates",
+    "href": "slides/data-viz.html#mapping-vaccination-rates",
+    "title": "Making data visual",
+    "section": "Mapping vaccination rates",
+    "text": "Mapping vaccination rates\n\n\n\n\n\n\n\nThe finding is in the headline. Readers know the takeaway before reading the map.\nThe map shows scale. Hundreds of dots show this is a statewide problem, not a local one.\nIt avoids clutter. By highlighting only the relevant data points — the schools where vaccination rates are below herd immunity — the map is easy to read at a glance.\nTooltips aren’t just garnish. The pop-ups add each school’s change since 2019 and its exemption rate."
+  },
+  {
+    "objectID": "slides/data-viz.html#section-1",
+    "href": "slides/data-viz.html#section-1",
+    "title": "Making data visual",
+    "section": "",
+    "text": "What we want to show\nNonmedical exemptions rose sharply during the COVID-19 pandemic."
+  },
+  {
+    "objectID": "slides/data-viz.html#rising-nonmedical-exemptions",
+    "href": "slides/data-viz.html#rising-nonmedical-exemptions",
+    "title": "Making data visual",
+    "section": "Rising nonmedical exemptions",
+    "text": "Rising nonmedical exemptions\n\n\n\n\n\n\n\nHeadline spells out the trend. “Nearly doubled” tells readers exactly what the line shows.\nEasy to read at a glance. Just two lines, with the key values labeled on the chart.\nColor prioritizes information. Green draws the eye to the Pennsylvania line first.\nMultiple points of comparison. The chart compares nonmedical exemption rates over time as well as between Pennsylvania and the national average."
+  },
+  {
+    "objectID": "slides/data-viz.html#same-story-different-focus",
+    "href": "slides/data-viz.html#same-story-different-focus",
+    "title": "Making data visual",
+    "section": "Same story, different focus",
+    "text": "Same story, different focus\n\n\n\n\n\n\n\nThe last chart asked: How have exemption rates changed in Pennsylvania?\nThis one asks: How does Pennsylvania stack up against other states?\nPick the version that serves your story. Both are accurate and draw on similar data, but each makes a different point."
+  },
+  {
+    "objectID": "slides/data-viz.html#section-2",
+    "href": "slides/data-viz.html#section-2",
+    "title": "Making data visual",
+    "section": "",
+    "text": "Walkthrough\nBuilding the chart in Datawrapper"
+  },
+  {
+    "objectID": "slides/data-viz.html#step-1-upload-the-data",
+    "href": "slides/data-viz.html#step-1-upload-the-data",
+    "title": "Making data visual",
+    "section": "Step 1: Upload the data",
+    "text": "Step 1: Upload the data\n\n\n\nConnecting to a Google Sheet allows you (or your team) makes it easy to edit data. Datawrapper pulls updated data automatically (just note that you have to hit republish to reflect the changes)."
+  },
+  {
+    "objectID": "slides/data-viz.html#step-2-check-the-data",
+    "href": "slides/data-viz.html#step-2-check-the-data",
+    "title": "Making data visual",
+    "section": "Step 2: Check the data",
+    "text": "Step 2: Check the data\n\n\n\nCheck that the data is complete and in the correct shape.\nWatch the colors. Numbers should be blue and dates green. Red cells flag a problem; dashes mean no data."
+  },
+  {
+    "objectID": "slides/data-viz.html#step-3-visualize",
+    "href": "slides/data-viz.html#step-3-visualize",
+    "title": "Making data visual",
+    "section": "Step 3: Visualize",
+    "text": "Step 3: Visualize\n\n\n\nPick the right chart.\nRefine and annotate the data. Here we use color to higlight data for Pennsylvania and label the lines directly.\nWrite a clear, concise headline and chatter.\nAdd footnotes and source for the data."
+  },
+  {
+    "objectID": "slides/data-viz.html#step-4-publish",
+    "href": "slides/data-viz.html#step-4-publish",
+    "title": "Making data visual",
+    "section": "Step 4: Publish",
+    "text": "Step 4: Publish\n\n\n\nPublish to get an embed code for your story.\nExport a PNG for print or social media.\nRepublish after any change. The live chart won’t update until you do."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I’m a data and investigative journalist at the Pittsburgh Post-Gazette, where I mine records and documents to surface stories that serve the public interest.\nMy reporting has covered a wide range of topics, from dark money in elections to toxic dust in coal mines to the fallout of falling vaccination rates. That work has won state and national awards, including from the Society of Professional Journalists, the Society of Environmental Journalists, the Association of Health Care Journalists, and the Association of Business Journalists, along with recognition from multiple local and state press groups.\nBefore the Post-Gazette, I was a reporter at OpenSecrets, a nonprofit newsroom covering the influence of money in U.S. politics.\nI earned a master’s in investigative reporting from the Howard Center for Investigative Journalism at Arizona State University and a bachelor’s in English literature from Virginia Commonwealth University. I also taught high school and spent two years in Armenia with the U.S. Peace Corps, teaching English to primary school students in a village near the Turkish border.\nI was born in Québec, Canada, but I grew up a thousand miles south in the suburbs outside of Richmond, Va.  \n\nConnect\n\n\n Email:  jcloutier@post-gazette.com\n\n\n Bluesky:  jrcloutier.com\n\n\n Signal:  jrcloutier.92\n\n\n\n\nGot a Tip?\nI welcome tips about corporate and government wrongdoing. The best tips come with corroborating evidence, such as data, documents, and firsthand testimony.\nIf sharing sensitive information, I recommend reaching out securely via Signal, a free encrypted messaging app used by journalists worldwide to protect source communications. Messages are end-to-end encrypted, meaning no one — not even Signal — can read them.\nReach me at jrcloutier.92."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jimmy Cloutier",
+    "section": "",
+    "text": "Recent work\n\n\n\n\n\nThe tragic death of a Pennsylvania Amish woman stricken by measles\n\n\n‘There was nothing they could do,’ said mother of an 18-year-old who suffered for weeks in hospital.\n\n\n\n\n\nSep 27, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nPennsylvania’s measles crisis: Inside the nation’s largest outbreak\n\n\nIn Amish and Mennonite country, experts fear hundreds of cases are going unreported as families battle the disease on their own\n\n\n\n\n\nSep 6, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nThe viral online attack on Pittsburgh doctors that sparked a national debate over vaccines\n\n\nAs childhood diseases soar, local medical experts launch U.S. effort to halt vaccine decline.\n\n\n\n\n\nJul 24, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nPennsylvania schools shared widely debunked vaccine claims with thousands of parents\n\n\nSchool links directed parents to website that claimed the shots cause autism, diabetes, paralysis — and death\n\n\n\n\n\nMay 24, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nImmunity Lost: How Pennsylvaia’s falling school vaccination rates and enforcement failures put thousands of children at risk\n\n\nAn investigation found that vaccination rates in hundreds of schools have fallen below levels needed to stem an outbreak.\n\n\n\n\n\nApr 20, 2026\n\n\nPittsburgh Post-Gazette and Frontline (PBS)\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "slides/data-reporting-pg-pres.html#public-records-and-data-a-key-resource",
     "href": "slides/data-reporting-pg-pres.html#public-records-and-data-a-key-resource",
     "title": "Public records and data",
@@ -166,20 +271,6 @@
     "title": "Public records and data",
     "section": "Still can’t find what you’re looking for?",
     "text": "Still can’t find what you’re looking for?\n\nCheck Github\n\nScrape of DOGE website\nWaPo fatal force database\n\nUse Google dorks to find hidden records and data\nScrape website (maybe).\nAsk for it.\nGather the data yourself."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Jimmy Cloutier",
-    "section": "",
-    "text": "Recent work\n\n\n\n\n\nThe tragic death of a Pennsylvania Amish woman stricken by measles\n\n\n‘There was nothing they could do,’ said mother of an 18-year-old who suffered for weeks in hospital.\n\n\n\n\n\nSep 27, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nPennsylvania’s measles crisis: Inside the nation’s largest outbreak\n\n\nIn Amish and Mennonite country, experts fear hundreds of cases are going unreported as families battle the disease on their own\n\n\n\n\n\nSep 6, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nThe viral online attack on Pittsburgh doctors that sparked a national debate over vaccines\n\n\nAs childhood diseases soar, local medical experts launch U.S. effort to halt vaccine decline.\n\n\n\n\n\nJul 24, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nPennsylvania schools shared widely debunked vaccine claims with thousands of parents\n\n\nSchool links directed parents to website that claimed the shots cause autism, diabetes, paralysis — and death\n\n\n\n\n\nMay 24, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nImmunity Lost: How Pennsylvaia’s falling school vaccination rates and enforcement failures put thousands of children at risk\n\n\nAn investigation found that vaccination rates in hundreds of schools have fallen below levels needed to stem an outbreak.\n\n\n\n\n\nApr 20, 2026\n\n\nPittsburgh Post-Gazette and Frontline (PBS)\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "I’m a data and investigative journalist at the Pittsburgh Post-Gazette, where I mine records and documents to surface stories that serve the public interest.\nMy reporting has covered a wide range of topics, from dark money in elections to toxic dust in coal mines to the fallout of falling vaccination rates. That work has won state and national awards, including from the Society of Professional Journalists, the Society of Environmental Journalists, the Association of Health Care Journalists, and the Association of Business Journalists, along with recognition from multiple local and state press groups.\nBefore the Post-Gazette, I was a reporter at OpenSecrets, a nonprofit newsroom covering the influence of money in U.S. politics.\nI earned a master’s in investigative reporting from the Howard Center for Investigative Journalism at Arizona State University and a bachelor’s in English literature from Virginia Commonwealth University. I also taught high school and spent two years in Armenia with the U.S. Peace Corps, teaching English to primary school students in a village near the Turkish border.\nI was born in Québec, Canada, but I grew up a thousand miles south in the suburbs outside of Richmond, Va.  \n\nConnect\n\n\n Email:  jcloutier@post-gazette.com\n\n\n Bluesky:  jrcloutier.com\n\n\n Signal:  jrcloutier.92\n\n\n\n\nGot a Tip?\nI welcome tips about corporate and government wrongdoing. The best tips come with corroborating evidence, such as data, documents, and firsthand testimony.\nIf sharing sensitive information, I recommend reaching out securely via Signal, a free encrypted messaging app used by journalists worldwide to protect source communications. Messages are end-to-end encrypted, meaning no one — not even Signal — can read them.\nReach me at jrcloutier.92."
   },
   {
     "objectID": "slides/pg-ai-in-journalism.html#accuracy",

@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel:wght@400;600;700&display=swap');
+
+/* Global: Georgia for body text, slightly smaller */
+.reveal {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.reveal p,
+.reveal li {
+  font-size: 0.77em;
+}
+
+/* Headings: Martel */
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4 {
+  font-family: 'Martel', serif;
+  font-weight: 700;
+}
+
+.reveal h2 {
+  font-size: 1.4em;
+  margin-bottom: 0.6em;
+}
+
+/* Space between slide text and stacked image */
+.reveal section p + img,
+.reveal section ul + img {
+  margin-top: 4em;
+}
+
+
+/* Global: breathing room between columns via padding (gap doesn't work when widths sum to 100%) */
+.reveal .column {
+  box-sizing: border-box;
+  padding: 0 2rem;
+}
+
+.reveal .column:first-child {
+  padding-left: 0;
+}
+
+.reveal .column:last-child {
+  padding-right: 0;
+}
+
+/* Images: drop-shadow follows PNG transparency/rounded corners instead of bounding box */
+.reveal img {
+  box-shadow: none !important;
+  filter: drop-shadow(4px 6px 12px rgba(0, 0, 0, 0.25));
+  background: transparent;
+}
+
+.reveal .slide-logo {
+  filter: none;
+  box-shadow: none !important;
+}
+
+/* Risk Framework: remove bullet dots, add column dividers */
+.reveal .risk-framework ul {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.reveal .risk-framework .columns {
+  gap: 0;
+}
+
+.reveal .risk-framework .column {
+  padding: 0 2.5rem;
+  box-sizing: border-box;
+}
+
+.reveal .risk-framework .column:first-child {
+  padding-left: 0;
+}
+
+.reveal .risk-framework .column:last-child {
+  padding-right: 0;
+}
+
+.reveal .risk-framework .column:not(:last-child) {
+  border-right: 1px solid #ccc;
+}
+
+/* Data viz deck: "Why use graphics?" cards */
+.reveal .viz-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 1em;
+}
+
+.reveal .viz-card {
+  display: flex;
+  align-items: center;
+  min-height: 3.2em;
+  padding: 0.6em 0.9em;
+  background: #fff;
+  border-radius: 6px;
+  border-left: 6px solid #222;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+}
+
+.reveal .viz-card p {
+  margin: 0;
+  font-family: 'Martel', serif;
+  font-weight: 700;
+  font-size: 0.72em;
+  line-height: 1.25;
+}
+
+.reveal .viz-card .bi {
+  flex-shrink: 0;
+  margin-right: 0.6em;
+  font-size: 1.4em;
+  color: #222;
+}
+
+.reveal .viz-card p {
+  display: flex;
+  align-items: center;
+}
+
+/* Data viz deck: Datawrapper walkthrough slides — bullets left, screenshot right */
+.reveal .walk {
+  display: grid;
+  grid-template-columns: 1fr 860px;
+  gap: 56px;
+  align-items: center;
+}
+
+.reveal .walk-shot {
+  background: #fff;
+  padding: 24px;
+  border-radius: 6px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+}
+
+.reveal .walk-shot img {
+  display: block;
+  max-width: 100%;
+  max-height: 640px;
+  margin: 0 auto;
+  filter: none;
+}
