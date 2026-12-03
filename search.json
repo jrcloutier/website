@@ -14,25 +14,25 @@
     "text": "2026\n    Immunity Lost\n    Pittsburgh Post-Gazette\n  \n\n  \n  \n\n    \n    \n      \n        \n      \n\n      \n      Installments\n\n      \n\n        \n          \n            Part 1\n            Apr 20, 2026\n          \n          \n            Immunity Lost: How Pennsylvania’s falling school vaccination rates and enforcement failures put thousands of children at risk\n          \n        \n\n        \n          \n            Part 2\n            May 24, 2026\n          \n          \n            Pennsylvania schools shared widely debunked vaccine claims with thousands of parents\n          \n        \n\n        \n          \n            Part 3\n            Jul 24, 2026\n          \n          \n            The viral online attack on Pittsburgh doctors that sparked a national debate over vaccines\n          \n        \n\n        \n          \n            Part 4\n            Sep 6, 2026\n          \n          \n            Pennsylvania’s measles crisis: Inside the nation’s largest outbreak\n          \n        \n\n        \n          \n            Part 5\n            Sep 27, 2026\n          \n          \n            The tragic death of a Pennsylvania Amish woman stricken by measles\n          \n        \n\n      \n    \n\n    \n    \n\n      \n      Reporters\n      \n        Jimmy Cloutier\n        Mike Sallah\n        Michael Wereschagin\n        Hanna Webster"
   },
   {
-    "objectID": "slides/data-viz.html#why-use-graphics",
-    "href": "slides/data-viz.html#why-use-graphics",
+    "objectID": "slides/data-viz.html#why-visualize-data",
+    "href": "slides/data-viz.html#why-visualize-data",
     "title": "Data visualizations",
-    "section": "Why use graphics?",
-    "text": "Why use graphics?\n\n\n Show scale\n\n\n Compare\n\n\n Track change over time\n\n\n Reveal patterns and outliers\n\n\n Reveal clusters\n\n\n Show distribution\n\n\n Uncover relationships\n\n\n Explain a process\n\n\n Reconstruct an event"
+    "section": "Why visualize data?",
+    "text": "Why visualize data?\n\n\n Show scale\n\n\n Compare values\n\n\n Track change over time\n\n\n Reveal patterns and outliers\n\n\n Spot clusters\n\n\n Show distribution\n\n\n Uncover relationships\n\n\n Explain a process\n\n\n Reconstruct an event"
   },
   {
     "objectID": "slides/data-viz.html#best-practices",
     "href": "slides/data-viz.html#best-practices",
     "title": "Data visualizations",
     "section": "Best practices",
-    "text": "Best practices\n\n\nStart with a statement\n\n\nSimple is usually better\n\n\nCut the clutter\n\n\nUse color with purpose\n\n\nHeadline and chatter matter\n\n\nUse annotations and clear labels\n\n\nDesign for phones first\n\n\nCite sources\n\n\nGraphics should stand on their own\n\n\nSimple beats clever."
+    "text": "Best practices\n\n\nStart with a statement\n\n\nSimple is usually better\n\n\nCut the clutter\n\n\nUse color with purpose\n\n\nHeadline and chatter matter\n\n\nUse annotations and clear labels\n\n\nDesign for phones first\n\n\nCite sources\n\n\nGraphics should stand on their own"
   },
   {
     "objectID": "slides/data-viz.html#immunity-lost",
     "href": "slides/data-viz.html#immunity-lost",
     "title": "Data visualizations",
     "section": "Immunity Lost",
-    "text": "Immunity Lost\nA Post-Gazette investigation published in April found that in 2024, one in four kindergarten classrooms in Pennsylvania reported vaccination rates below the threshold for herd immunity for measles, leaving hundreds of classrooms vulnerable to the spread of the virus.\nDriving the trend: thousands of parents seeking exemptions from vaccine requirements.\nPublished in partnership with Frontline (PBS).\nRead the project"
+    "text": "Immunity Lost\n\nA Post-Gazette investigation published in April 2026 found that in hundreds of schools across Pennsylvania, kindergarten vaccination rates had fallen to precariously low levels over the last six years, leaving one in four schools vulnerable to the spread of once-rare infectious diseases. What’s more, the investigation showed that the problem wasn’t confined to one or two areas of the state. Instead, schools in every corner of Pennsylvania were reporting immunization rates well below herd immunity for measles and other viruses.\nDriving that trend are thousands of parents who have sought exemptions to the state’s immunization requirement over religious or philosophical objections, data showed. In 2025, nearly 6,900 kindergarteners — about 5% — had nonmedical exemptions, almost double the 2019 number.\nThe investigation, conducted in conjunction with FRONTLINE, sounded the alarm about the risk Pennsylvania faced of an outbreak, weeks before the current health crisis."
   },
   {
     "objectID": "slides/data-viz.html#section",
@@ -81,7 +81,7 @@
     "href": "slides/data-viz.html#step-1-upload-the-data",
     "title": "Data visualizations",
     "section": "Step 1: Upload the data",
-    "text": "Step 1: Upload the data\n\n\n\nConnecting to a Google Sheet allows you (or your team) makes it easy to edit data. Datawrapper pulls updated data automatically (just note that you have to hit republish to reflect the changes)."
+    "text": "Step 1: Upload the data\n\n\n\nConnecting to a Google Sheet makes it easy for you (or your team) to edit the data. Datawrapper pulls updated data automatically (just note that you have to hit republish to reflect the changes)."
   },
   {
     "objectID": "slides/data-viz.html#step-2-check-the-data",
@@ -116,7 +116,7 @@
     "href": "index.html",
     "title": "Jimmy Cloutier",
     "section": "",
-    "text": "Recent work\n\n\n\n\n\nThe tragic death of a Pennsylvania Amish woman stricken by measles\n\n\n‘There was nothing they could do,’ said mother of an 18-year-old who suffered for weeks in hospital.\n\n\n\n\n\nSep 27, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nPennsylvania’s measles crisis: Inside the nation’s largest outbreak\n\n\nIn Amish and Mennonite country, experts fear hundreds of cases are going unreported as families battle the disease on their own\n\n\n\n\n\nSep 6, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nThe viral online attack on Pittsburgh doctors that sparked a national debate over vaccines\n\n\nAs childhood diseases soar, local medical experts launch U.S. effort to halt vaccine decline.\n\n\n\n\n\nJul 24, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nPennsylvania schools shared widely debunked vaccine claims with thousands of parents\n\n\nSchool links directed parents to website that claimed the shots cause autism, diabetes, paralysis — and death\n\n\n\n\n\nMay 24, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nImmunity Lost: How Pennsylvaia’s falling school vaccination rates and enforcement failures put thousands of children at risk\n\n\nAn investigation found that vaccination rates in hundreds of schools have fallen below levels needed to stem an outbreak.\n\n\n\n\n\nApr 20, 2026\n\n\nPittsburgh Post-Gazette and Frontline (PBS)\n\n\n\n\n\nNo matching items"
+    "text": "Recent work\n\n\n\n\n\nThe tragic death of a Pennsylvania Amish woman stricken by measles\n\n\n‘There was nothing they could do,’ said mother of an 18-year-old who suffered for weeks in hospital.\n\n\n\n\n\nSep 27, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nPennsylvania’s measles crisis: Inside the nation’s largest outbreak\n\n\nIn Amish and Mennonite country, experts fear hundreds of cases are going unreported as families battle the disease on their own\n\n\n\n\n\nSep 6, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nThe viral online attack on Pittsburgh doctors that sparked a national debate over vaccines\n\n\nAs childhood diseases soar, local medical experts launch U.S. effort to halt vaccine decline.\n\n\n\n\n\nJul 24, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nPennsylvania schools shared widely debunked vaccine claims with thousands of parents\n\n\nSchool links directed parents to website that claimed the shots cause autism, diabetes, paralysis — and death\n\n\n\n\n\nMay 24, 2026\n\n\nPittsburgh Post-Gazette\n\n\n\n\n\n\n\nImmunity Lost: How Pennsylvania’s falling school vaccination rates and enforcement failures put thousands of children at risk\n\n\nAn investigation found that vaccination rates in hundreds of schools have fallen below levels needed to stem an outbreak.\n\n\n\n\n\nApr 20, 2026\n\n\nPittsburgh Post-Gazette and Frontline (PBS)\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "slides/data-reporting-pg-pres.html#public-records-and-data-a-key-resource",
